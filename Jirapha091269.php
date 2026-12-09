@@ -13,4 +13,3 @@ echo "<p>Faculty: $faculty</p>";
 echo "<p>Subject: $subject</p>";
 echo "<p>PHP is working!</p>";
 ?>
-in
