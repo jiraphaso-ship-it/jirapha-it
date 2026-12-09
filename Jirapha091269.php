@@ -3,7 +3,7 @@
 <body>
     
 <?php
-$name = "Jirapha Sodsri";
+$name = "Jirapha Sodsee";
 $faculty = "Faculty of Science";
 $subject = "Internet Technology";
 
